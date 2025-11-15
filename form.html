@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Create Resume</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="form-container">
+    <h2>Fill Your Details</h2>
+    <form action="preview.html" method="GET">
+
+      <label>Full Name</label>
+      <input type="text" name="name" required>
+
+      <label>Email</label>
+      <input type="email" name="email" required>
+
+      <label>Phone</label>
+      <input type="text" name="phone" required>
+
+      <label>Education</label>
+      <textarea name="education" placeholder="Ex: BCA from XYZ College" required></textarea>
+
+      <label>Skills</label>
+      <textarea name="skills" placeholder="Ex: HTML, CSS, JavaScript" required></textarea>
+
+      <label>Experience</label>
+      <textarea name="experience" placeholder="Optional"></textarea>
+
+      <label>Objective</label>
+      <textarea name="objective" placeholder="Your career goal"></textarea>
+
+      <button type="submit">Preview Resume</button>
+    </form>
+  </div>
+</body>
+</html>
